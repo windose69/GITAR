@@ -1,0 +1,24 @@
+================================================================
+FRETBOARD ATLAS — BILINGUAL (ENGLISH / PERSIAN) OFFLINE GUITAR APP
+================================================================
+
+What is inside this folder:
+  - index.html             (Complete offline bilingual guitar app)
+  - manifest.json          (iPhone standalone Home Screen manifest)
+  - sw.js                  (Offline Service Worker — runs in Airplane Mode)
+  - apple-touch-icon.png   (180x180 custom guitar fretboard iPhone icon)
+  - icon-192.png           (192x192 app icon)
+  - icon-512.png           (512x512 app icon)
+
+INSTALLING ON IPHONE VIA GITHUB PAGES (~60 SECONDS, 100% FREE):
+  1. Create a NEW public GitHub repository (e.g., "fretboard-atlas")
+     — separate from your Polymath Atlas repository so both apps live
+     side-by-side on your iPhone Home Screen with separate offline storage!
+  2. Unzip FretboardAtlas_Guitar_App.zip and upload all 6 app files
+     directly into the root of the main branch.
+  3. Go to Settings -> Pages -> Branch: main / (root) -> Save.
+  4. Open https://YOUR-USERNAME.github.io/fretboard-atlas/ in SAFARI.
+  5. Wait 2-3 seconds for offline caching, tap Share -> Add to Home Screen
+     (confirm "Open as Web App" is ON) -> Add!
+  6. Tap "فا" / "EN" in the top bar anytime to switch between full RTL
+     Persian and English. Turn on Airplane Mode to test!
